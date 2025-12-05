@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">MusicApp</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Discover Music</string>
+    <string name="onboarding_desc_1">Explore millions of songs from various genres and artists</string>
+    <string name="onboarding_title_2">Create Playlists</string>
+    <string name="onboarding_desc_2">Build your personal playlists with favorite tracks</string>
+    <string name="onboarding_title_3">Enjoy Anywhere</string>
+    <string name="onboarding_desc_3">Listen to music on the go, anytime, anywhere</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Auth -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="name">Name</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="register_as">Register as</string>
+    <string name="role_user">User</string>
+    <string name="role_admin">Admin</string>
+
+    <!-- Validation -->
+    <string name="error_field_required">This field is required</string>
+    <string name="error_invalid_email">Enter a valid email address</string>
+    <string name="error_password_mismatch">Passwords don\'t match</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_user">Welcome, User!</string>
+    <string name="welcome_admin">Welcome, Admin!</string>
+    <string name="home">Home</string>
+    <string name="playlists">Playlists</string>
+    <string name="recently_played">Recently Played</string>
+    <string name="manage_songs">Manage Songs</string>
+    <string name="manage_users">Manage Users</string>
+    <string name="logout">Logout</string>
+    <string name="music_categories">Music Categories</string>
+
+    <!-- Music Categories -->
+    <string name="pop">Pop</string>
+    <string name="rock">Rock</string>
+    <string name="hip_hop">Hip Hop</string>
+    <string name="jazz">Jazz</string>
+    <string name="classical">Classical</string>
+    <string name="electronic">Electronic</string>
+    <array name="roles_array">
+        <item>User</item>
+        <item>Admin</item>
+    </array>
+</resources>
